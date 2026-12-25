@@ -1,0 +1,16 @@
+{
+  "gmail_query": "has:attachment newer_than:60d",
+  "sender_whitelist": [],
+  "processed_label": "素材已處理",
+  "drive_parent_folder_id": "請填入 Drive 上層資料夾 ID",
+  "allowed_extensions": [
+    ".jpg", ".jpeg", ".png", ".gif", ".webp", ".heic", ".heif",
+    ".bmp", ".tif", ".tiff", ".pdf", ".ai", ".psd", ".zip", ".rar"
+  ],
+  "min_attachment_bytes": 20480,
+  "skip_inline_images": true,
+  "max_messages_per_run": 50,
+  "store_name_overrides": {
+    "example@example.com": "喜財快餐便當店"
+  }
+}

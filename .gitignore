@@ -1,0 +1,8 @@
+# 憑證絕對不進版控
+credentials.json
+token.json
+config.json
+
+logs/
+__pycache__/
+*.pyc
